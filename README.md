@@ -84,7 +84,7 @@ MERN-ECOMMERCE/
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/ashikkumar117792-droid/MERN-ECOMMERCE.git
 cd MERN-ECOMMERCE
 ```
 
